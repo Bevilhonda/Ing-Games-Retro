@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.layout.BorderPane?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.Button?>
+
+<BorderPane xmlns:fx="http://javafx.com/fxml"
+            fx:controller="br.com.ingagamerretro.ingagamerretro.HelloController"
+            style="-fx-background-color: #121212;">
+
+    <left>
+        <VBox spacing="20"
+              prefWidth="220"
+              style="-fx-background-color: #1e1e1e; -fx-padding: 25;">
+
+            <Label text="INGÁ GAMER"
+                   style="-fx-text-fill: #90ee90; -fx-font-size: 22px; -fx-font-weight: bold;"/>
+
+            <Label text="RETRO"
+                   style="-fx-text-fill: white; -fx-font-size: 18px;"/>
+
+            <Button text="Início" maxWidth="Infinity"/>
+            <Button text="Consoles" maxWidth="Infinity"/>
+            <Button text="Biblioteca" maxWidth="Infinity"/>
+            <Button text="Configurações" maxWidth="Infinity"/>
+
+        </VBox>
+    </left>
+
+    <center>
+        <VBox spacing="15"
+              style="-fx-padding: 35;">
+
+            <Label text="Bem-vindo ao Ingá Gamer Retro"
+                   style="-fx-text-fill: white; -fx-font-size: 28px; -fx-font-weight: bold;"/>
+
+            <Label text="Sua coleção de jogos clássicos em um só lugar."
+                   style="-fx-text-fill: #aaaaaa; -fx-font-size: 15px;"/>
+
+        </VBox>
+    </center>
+
+</BorderPane>
